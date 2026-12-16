@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    background-color: #111827;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.35);
+}
+
+.display {
+    background-color: #022c22;
+    color: #4ade80;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    word-break: break-all;
+}
+
+.expression {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 18px;
+    color: rgba(74, 222, 128, 0.72);
+    min-height: 24px;
+    text-align: right;
+}
+
+.result {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 40px;
+    font-weight: 700;
+    color: #4ade80;
+    line-height: 1.15;
+    text-align: right;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    border-radius: 12px;
+    padding: 18px 10px;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s ease, filter 0.15s ease;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-number {
+    background-color: #25313f;
+    color: #e5e7eb;
+}
+
+.btn-operator {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.btn-clear {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.btn-equal {
+    background-color: #16a34a;
+    color: #ffffff;
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 16px;
+    }
+
+    .btn {
+        padding: 15px 8px;
+        font-size: 19px;
+    }
+
+    .result {
+        font-size: 32px;
+    }
+}
