@@ -1,0 +1,7 @@
+.container {
+    max-width: 960px;
+}
+
+.table th {
+    white-space: nowrap;
+}
