@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiệu ứng ảnh với CSS Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <svg class="svg-filters" width="0" height="0" aria-hidden="true">
+        <defs>
+            <filter id="wave-filter">
+                <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" result="noise"></feTurbulence>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="lab-wrapper">
+        <section class="preview-card" aria-label="Khung hiển thị ảnh hiệu ứng">
+            <img id="rose-image" class="rose-image effect-gray" src="images/hoahong.gif" alt="Hoa hồng">
+            <div class="caption-text">Special For You</div>
+        </section>
+
+        <section class="controls" id="controls" aria-label="Thanh nút chọn hiệu ứng">
+            <button type="button" class="filter-btn active" data-effect="effect-gray">Gray</button>
+            <button type="button" class="filter-btn" data-effect="effect-xray">Xray</button>
+            <button type="button" class="filter-btn" data-effect="effect-invert">Invert</button>
+            <button type="button" class="filter-btn" data-effect="effect-fliph">FlipH</button>
+            <button type="button" class="filter-btn" data-effect="effect-flipv">FlipV</button>
+            <button type="button" class="filter-btn" data-effect="effect-glow">Glow</button>
+            <button type="button" class="filter-btn" data-effect="effect-shadow">Shadow</button>
+            <button type="button" class="filter-btn" data-effect="effect-bold-shadow">Bold Shadow</button>
+            <button type="button" class="filter-btn" data-effect="effect-dropshadow">DropShadow</button>
+            <button type="button" class="filter-btn" data-effect="effect-blur">Blur</button>
+            <button type="button" class="filter-btn" data-effect="effect-wave">Wave</button>
+            <button type="button" class="filter-btn" data-effect="effect-mask">Mask</button>
+            <button type="button" class="filter-btn" data-effect="effect-alpha">Alpha</button>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
