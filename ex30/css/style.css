@@ -1,0 +1,13 @@
+.sidebar {
+    width: 230px;
+}
+
+.progress {
+    height: 6px;
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        width: 100%;
+    }
+}
