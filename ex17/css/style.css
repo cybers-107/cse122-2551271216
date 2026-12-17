@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fff7ed;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+}
+
+.page {
+    width: 100%;
+    max-width: 540px;
+}
+
+.form-card {
+    background-color: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    padding: 30px 28px;
+    box-shadow: 0 12px 28px rgba(194, 65, 12, 0.08);
+}
+
+.form-header {
+    margin-bottom: 22px;
+}
+
+.form-header h1 {
+    color: #c2410c;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.form-header p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #111827;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #c2410c;
+}
+
+.form-group.valid input {
+    border-color: #16a34a;
+    background-color: #f0fdf4;
+}
+
+.form-group.invalid input {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.feedback {
+    display: block;
+    min-height: 18px;
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.form-group.valid .feedback {
+    color: #16a34a;
+}
+
+.form-group.invalid .feedback {
+    color: #dc2626;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 13px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #c2410c;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #9a3412;
+}
+
+.form-status {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 20px;
+}
+
+.form-status.success {
+    color: #16a34a;
+}
+
+.form-status.error {
+    color: #dc2626;
+}
+
+@media (max-width: 480px) {
+    .form-card {
+        padding: 22px 18px;
+    }
+}
