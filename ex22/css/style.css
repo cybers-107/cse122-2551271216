@@ -1,0 +1,124 @@
+:root {
+    --bg: #f8fafc;
+    --text: #0f172a;
+    --muted: #475569;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --accent: #2563eb;
+    --switch-bg: #2563eb;
+}
+
+body.dark {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --card: #1e293b;
+    --border: #334155;
+    --accent: #60a5fa;
+    --switch-bg: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.35s ease, color 0.35s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 16px;
+}
+
+.theme-container {
+    width: 100%;
+    max-width: 780px;
+}
+
+.theme-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.theme-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text);
+    transition: color 0.35s ease;
+}
+
+.theme-switch {
+    position: relative;
+    width: 58px;
+    height: 32px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--switch-bg);
+    cursor: pointer;
+    padding: 4px;
+    transition: background-color 0.35s ease;
+}
+
+.switch-knob {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+body.dark .switch-knob {
+    transform: translateX(26px);
+}
+
+.cards-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.info-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 22px;
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.info-card h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 8px;
+    transition: color 0.35s ease;
+}
+
+.info-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text);
+    transition: color 0.35s ease;
+}
+
+.info-card code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13px;
+}
+
+.theme-footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--muted);
+    transition: color 0.35s ease;
+}
