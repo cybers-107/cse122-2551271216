@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #faf8f2;
+    color: #262626;
+    line-height: 1.7;
+    padding: 32px 16px;
+}
+
+.article-page {
+    max-width: 840px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 32px 34px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.07);
+}
+
+.story-header {
+    margin-bottom: 18px;
+}
+
+.story-header h1 {
+    color: #e65100;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: #e65100;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.story-content::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.flower-photo {
+    float: right;
+    width: 250px;
+    max-width: 42%;
+    margin: 4px 0 14px 24px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+    display: block;
+}
+
+.story-content p {
+    font-size: 16px;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+.lead-paragraph::first-letter {
+    float: left;
+    font-size: 54px;
+    line-height: 0.85;
+    font-weight: 700;
+    color: #e65100;
+    padding-right: 10px;
+    padding-top: 4px;
+}
+
+.specialty-box {
+    margin-top: 22px;
+    background-color: #f4fbf4;
+    border: 2px solid #2e7d32;
+    border-radius: 10px;
+    padding: 20px 26px;
+}
+
+.specialty-box h2 {
+    color: #2e7d32;
+    font-style: italic;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.specialty-list {
+    columns: 2;
+    column-gap: 36px;
+    list-style-type: disc;
+    padding-left: 20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+}
+
+.specialty-list li {
+    margin-bottom: 10px;
+    break-inside: avoid;
+}
+
+@media (max-width: 640px) {
+    .article-page {
+        padding: 22px 18px;
+    }
+
+    .flower-photo {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 16px 0;
+    }
+
+    .specialty-list {
+        columns: 1;
+    }
+}
