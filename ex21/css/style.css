@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #1f2937;
+}
+
+.portal-layout {
+    max-width: 1120px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "sidebar main ads";
+}
+
+.portal-banner {
+    grid-area: banner;
+    background-color: #c62828;
+    background-image: linear-gradient(rgba(198, 40, 40, 0.82), rgba(142, 0, 0, 0.85)), url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.banner-logo {
+    height: 44px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.portal-banner h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.portal-sidebar {
+    grid-area: sidebar;
+    background: linear-gradient(180deg, #c62828 0%, #8e0000 100%);
+    padding: 12px 0;
+}
+
+.sidebar-menu {
+    list-style: none;
+}
+
+.sidebar-menu li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.sidebar-menu a {
+    display: block;
+    padding: 13px 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    font-weight: 600;
+}
+
+.portal-main {
+    grid-area: main;
+    background-color: #ffffff;
+    padding: 24px 26px;
+}
+
+.section-heading {
+    color: #c62828;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.submenu-box {
+    background-color: #ffe082;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.submenu-box a {
+    color: #3e2723;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.submenu-box a:hover {
+    text-decoration: underline;
+}
+
+.lesson-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 22px 24px;
+}
+
+.lesson-prompt {
+    font-size: 15px;
+    color: #374151;
+    margin-bottom: 18px;
+}
+
+.lesson-sample {
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #111827;
+}
+
+.portal-ads {
+    grid-area: ads;
+    background-color: #fafafa;
+    border-left: 1px solid #ececec;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+}
+
+.ad-item {
+    width: 100%;
+}
+
+.ad-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+    .portal-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "sidebar"
+            "main"
+            "ads";
+    }
+
+    .portal-ads {
+        border-left: none;
+        border-top: 1px solid #ececec;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .ad-item {
+        max-width: 160px;
+    }
+}
